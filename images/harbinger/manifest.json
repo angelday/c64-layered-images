@@ -1,0 +1,42 @@
+{
+  "name": "Harbinger",
+  "author": "Sulevi",
+  "released": 2026,
+  "csdb": "https://csdb.dk/release/?id=266302",
+  "layers": [
+    {
+      "file": "background.png",
+      "role": "background"
+    },
+    {
+      "file": "bitmap.png",
+      "name": "Hires and multicolor bitmap",
+      "description": "$D016 is switched on every raster line: multicolor on odd lines, hires on even lines (written in the left border at cycle 6), so every second pixel row is hires."
+    },
+    {
+      "file": "sprites-top-multicolor.png",
+      "name": "Top multicolor sprites",
+      "role": "sprite"
+    },
+    {
+      "file": "sprites-top-hires.png",
+      "name": "Top hires sprites",
+      "role": "sprite"
+    },
+    {
+      "file": "sprites-bottom-multicolor.png",
+      "name": "Bottom multicolor sprites",
+      "role": "sprite"
+    },
+    {
+      "file": "sprites-bottom-hires.png",
+      "name": "Bottom hires sprites",
+      "role": "sprite"
+    },
+    {
+      "file": "sprite-markers.png",
+      "name": "Sprite markers",
+      "role": "overlay"
+    }
+  ]
+}

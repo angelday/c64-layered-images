@@ -1,0 +1,51 @@
+{
+  "name": "Electrified",
+  "author": "The Sarge",
+  "released": 2026,
+  "csdb": "https://csdb.dk/release/?id=266297",
+  "layers": [
+    {
+      "file": "background.png",
+      "role": "background"
+    },
+    {
+      "file": "bitmap.png",
+      "name": "Multicolor bitmap"
+    },
+    {
+      "file": "sprites-top-multicolor.png",
+      "name": "Top multicolor sprites",
+      "role": "sprite"
+    },
+    {
+      "file": "sprites-top-x-expanded.png",
+      "name": "Top X-expanded sprites",
+      "role": "sprite"
+    },
+    {
+      "file": "sprites-left-multicolor.png",
+      "name": "Left multicolor sprites",
+      "role": "sprite"
+    },
+    {
+      "file": "sprites-right-multicolor.png",
+      "name": "Right multicolor sprites",
+      "role": "sprite"
+    },
+    {
+      "file": "sprites-bottom-multicolor.png",
+      "name": "Bottom multicolor sprites",
+      "role": "sprite"
+    },
+    {
+      "file": "sprites-bottom-x-expanded.png",
+      "name": "Bottom X-expanded sprites",
+      "role": "sprite"
+    },
+    {
+      "file": "sprite-markers.png",
+      "name": "Sprite markers",
+      "role": "overlay"
+    }
+  ]
+}
