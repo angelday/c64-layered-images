@@ -3,5 +3,26 @@
   "author": "Algorithm",
   "released": 2026,
   "csdb": "https://csdb.dk/release/?id=266353",
-  "hasSprites": true
+  "layers": [
+    {
+      "file": "background.png",
+      "role": "background"
+    },
+    {
+      "file": "paper.png",
+      "name": "Hires FLI paper",
+      "description": "The '0' colour of every 8x1 strip, any of the 16 (FLI: a new screen on every line). It shows wherever neither the sprites nor the ink cover it."
+    },
+    {
+      "file": "sprites-underlay.png",
+      "name": "Sprite underlay",
+      "role": "sprite",
+      "description": "Sprites 2-7, multicolour and X-expanded, behind the bitmap: 4x1 blocks, transparent or one of three colours (two for the whole picture, one per 48-pixel band). A sprite crunch and Y re-triggers give every line its own sprite row."
+    },
+    {
+      "file": "ink.png",
+      "name": "Hires FLI ink",
+      "description": "The '1' colour of every 8x1 strip, any of the 16, pixel-exact. In front of the sprites ($D01B = $FF), so it is never covered."
+    }
+  ]
 }
